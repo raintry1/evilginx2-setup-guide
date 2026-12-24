@@ -125,6 +125,11 @@ auth_urls:
 landing_path:
   - /login
 ```
+### use can also use 
+```
+https://github.com/An0nUD4Y/Evilginx-Phishlets
+https://github.com/jeanlucndato/Evilginx2-Phishlets
+```
 
 ### 📖 Field Reference
 
